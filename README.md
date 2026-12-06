@@ -4,6 +4,8 @@ Android, Windows, and systems developer. I build production tools at [Safe Syste
 
 전용훈. 사내 툴과 개인 앱을 만들고, Grok Bot·Grok Build와 함께 개발합니다. 이 페이지는 [Grok for Builders](https://grok.com/builders) 검토용 소개입니다. 플래그십 소스는 비공개이며, 요청하시면 저장소 접근을 열어 드립니다.
 
+I've been a paying Cursor user since September 2024. I started with the Cursor editor, and I still build and run these projects every day — now with Grok Build and Grok Bot.
+
 Intended public repo: [`yonghunJeon/portfolio`](https://github.com/yonghunJeon).
 
 ---
@@ -41,7 +43,7 @@ Worky, a built-in assistant in the app, can answer using the selected PC and sha
 
 **If I had Grok Ultra / API access** I would add a direct Grok API path so sessions do not have to depend on the hook workaround. That is a plan, not something I have shipped.
 
-**Question for the Grok team.** Is sharing a single session between the Grok Build IDE-extension chat panel and the Grok Build CLI not supported yet, or is a unified session on the roadmap? I currently use the hook-based workaround above so I can follow and drive the same conversation from my phone. If an official integration already exists or is planned, I would gladly switch to it.
+**Question for the Grok team.** I've used Cursor since September 2024 and now do this work daily in Grok Build and Grok Bot. Is sharing a single session between the Grok Build IDE-extension chat panel and the Grok Build CLI not supported yet, or is a unified session on the roadmap? I currently use the hook-based workaround above so I can follow and drive the same conversation from my phone, and I would gladly switch to an official integration if one exists or is planned.
 
 Source is private; access available on request. Screenshots for this project are available on request.
 
